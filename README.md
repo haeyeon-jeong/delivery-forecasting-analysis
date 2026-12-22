@@ -30,9 +30,9 @@ The analysis covers January 2022 to March 2025, focusing on delivery operations 
 | Dataset | Source | Description |
 |---|---|---|
 | Company Delivery Data | Private Company | Daily delivery quantities, weights, and rescheduling records |
-| Building Permits | U.S. Census Bureau / FRED | Monthly residential building permits in the Dallas–Fort Worth area |
-| Mortgage Rates | Freddie Mac / FRED | U.S. 30-year fixed mortgage rates |
-| Weather | NOAA | Daily precipitation and temperature near Dallas Love Field Airport |
+| Building Permits | [U.S. Census Bureau / FRED](https://fred.stlouisfed.org/series/DALL148BPPRIV) | Monthly residential building permits in the Dallas–Fort Worth area |
+| Mortgage Rates | [Freddie Mac / FRED](https://fred.stlouisfed.org/series/MORTGAGE30US) | U.S. 30-year fixed mortgage rates |
+| Weather | [NOAA – Dallas FAA Airport](https://www.ncdc.noaa.gov/cdo-web/datasets/GHCND/stations/GHCND%3AUSW00013960/detail) | Daily precipitation and temperature at Dallas Love Field Airport |
 
 ### Data Availability
 
