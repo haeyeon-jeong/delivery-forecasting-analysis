@@ -90,7 +90,6 @@ The LR8 model achieved a **21.2% lower MAE** than the baseline during the six-mo
 - Some months contained incomplete delivery records
 - Forecasting was evaluated on only six test months
 - Weather data came from a single weather station
-- Correlations do not establish causation
 
 ---
 
