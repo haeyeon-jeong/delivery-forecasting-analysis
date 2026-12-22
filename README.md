@@ -25,22 +25,42 @@ The analysis examines relationships between delivery activity, housing market in
 
 ## Dataset
 
-The analysis covers January 2022 to March 2025, focusing on delivery operations in the Dallas, Texas area.
+This project analyzes delivery operations in the Dallas, Texas area from January 2022 to March 2025, using company records and external housing market and weather data.
 
-| Dataset | Source | Description |
-|---|---|---|
-| Company Delivery Data | Private Company | Daily delivery quantities, weights, and rescheduling records |
-| Building Permits | [U.S. Census Bureau / FRED](https://fred.stlouisfed.org/series/DALL148BPPRIV) | Monthly residential building permits in the Dallas–Fort Worth area |
-| Mortgage Rates | [Freddie Mac / FRED](https://fred.stlouisfed.org/series/MORTGAGE30US) | U.S. 30-year fixed mortgage rates |
-| Weather | [NOAA – Dallas FAA Airport](https://www.ncdc.noaa.gov/cdo-web/datasets/GHCND/stations/GHCND%3AUSW00013960/detail) | Daily precipitation and temperature at Dallas Love Field Airport |
+| Dataset | Source | Period | Description |
+|---|---|---|---|
+| Company Delivery Data | Private Company | Jan 3, 2022 – Mar 17, 2025 | Daily delivery quantities, weights, and rescheduling records |
+| Building Permits | [U.S. Census Bureau / FRED](https://fred.stlouisfed.org/series/DALL148BPPRIV) | Oct 2021 – Mar 2025 | Monthly residential building permits in the Dallas–Fort Worth area |
+| Mortgage Rates | [Freddie Mac / FRED](https://fred.stlouisfed.org/series/MORTGAGE30US) | Oct 2021 – Mar 2025 | Monthly U.S. 30-year fixed mortgage rates |
+| Weather | [NOAA](https://www.ncei.noaa.gov/cdo-web/search?datasetid=GHCND) | Jan 1, 2022 – Mar 31, 2025 | Daily precipitation and temperature at Dallas Love Field Airport |
 
-### Data Availability
+### Data Availability & Access
 
-The company delivery dataset was provided through an educational project and is not publicly available in full. A limited sample is included in the Jupyter Notebook to illustrate the data structure.
+The company delivery dataset was provided for an educational project and is not publicly available in full. A limited sample is included in the Jupyter Notebook to illustrate the data structure.
 
-The publicly available building permits, mortgage rates, and weather datasets are included in the `data/` folder.
+The external datasets are publicly accessible through FRED and NOAA but are not included in this repository.
 
-The full analysis cannot be reproduced without access to the original company delivery dataset.
+As the original company dataset is not available, the notebook is provided for reference rather than full reproduction of the analysis.
+
+**External Data Sources**
+
+1. **Building Permits**
+   - Source: [FRED – DALL148BPPRIV](https://fred.stlouisfed.org/series/DALL148BPPRIV)
+   - Frequency: Monthly
+   - Period: October 2021 – March 2025
+
+2. **Mortgage Rates**
+   - Source: [FRED – MORTGAGE30US](https://fred.stlouisfed.org/series/MORTGAGE30US)
+   - Frequency: Monthly
+   - Period: October 2021 – March 2025
+
+3. **Weather**
+   - Source: [NOAA Climate Data Online](https://www.ncdc.noaa.gov/cdo-web/)
+   - Dataset: Daily Summaries
+   - Station: Dallas FAA Airport (GHCND:USW00013960)
+   - Period: January 1, 2022 – March 31, 2025
+   - Variables: Precipitation and temperature
+   - Data can be requested through NOAA Climate Data Online. Account access may be required for the download process.
 
 ---
 
