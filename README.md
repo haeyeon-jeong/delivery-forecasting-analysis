@@ -25,6 +25,8 @@ The project focuses on delivery operations in the Dallas, Texas area from Januar
 | Mortgage Rates | [Freddie Mac / FRED](https://fred.stlouisfed.org/series/MORTGAGE30US) | Oct 2021 – Mar 2025 | Monthly U.S. 30-year fixed mortgage rates |
 | Weather | [NOAA](https://www.ncei.noaa.gov/cdo-web/search?datasetid=GHCND) | Jan 1, 2022 – Mar 31, 2025 | Daily precipitation and temperature at Dallas Love Field Airport |
 
+Building permits and mortgage rate data were collected starting in October 2021, three months before the company delivery records, to support time-lag analysis of up to three months.
+
 ### Data Availability & Access
 
 The company delivery dataset was provided for an educational project and is not publicly available. A limited sample is included in the Jupyter Notebook to illustrate the data structure.
